@@ -1,3 +1,4 @@
+
 Learning Tracking : Git and # parallel programming 
 *Topics
 -Git/Virtual Environment
@@ -16,3 +17,4 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
 
  
+***
