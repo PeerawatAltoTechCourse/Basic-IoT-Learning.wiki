@@ -24,7 +24,14 @@ And I'm moving this to Git Wiki and take some notes on
 
 Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
+1.If I make a team project on git server. I can do the project offine and separately on my local computer , this is called "Clone".
 
+2.Then, I can update(sync) on the server using Pull/Merge/Push
+
+3.Git can track versions. If there's new members , they can back using or debugging any of old versions.
+
+
+ 
 
  
 ***
