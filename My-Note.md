@@ -18,6 +18,8 @@ Learning Tracking : Git and # parallel programming
 
 -RUN "python python_file_name.py" and ENTER 
 
+-Use Git on my desktop and learning some significant keys
+
 
 And I'm moving this to Git Wiki and take some notes on
 
@@ -29,6 +31,21 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 2.Then, I can update(sync) on the server using Pull/Merge/Push
 
 3.Git can track versions. If there's new members , they can back using or debugging any of old versions.
+
+4.Key for Git bash (Local)
+
+4.1 checking version : git --version
+
+4.2 clear : clear
+
+4.3 configuration : git config --list
+(-Git will display the current configuration settings for the repository.
+ -Include user-specific configuration values ex. user's name and email
+ -Repository-specific configuration values ex. the remote repository URLs, branch configurations)
+
+4.4 setting User's name and user's email
+-name : git config --global user.name "your_user_name"
+-email : git config --global user.email "your_user_email" 
 
 
  
