@@ -49,7 +49,7 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
 5.Git Workflow
 
-5.1 Create a Project folder and files (untracked by Git) : You can use Git Bash to create files
+5.1 Create a Project folder and files (untracked by Git) : You can use Git Bash to create files 
 
 
  
