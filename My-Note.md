@@ -49,13 +49,17 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
 4.2 clear : clear
 
-4.3 configuration : git config --list
+4.3 configuration : [key] git config --list
+
 (-Git will display the current configuration settings for the repository.
+
  -Include user-specific configuration values ex. user's name and email
+
  -Repository-specific configuration values ex. the remote repository URLs, branch configurations)
 
 4.4 setting User's name and user's email
 -name : git config --global user.name "your_user_name"
+
 -email : git config --global user.email "your_user_email" 
 
 5.Git Workflow
@@ -67,11 +71,12 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 5.2 (Working Directory , tracked by Git) Git init : 
 
  - Using Git to check or inspect the project files informations such as locations
+
  - Continue to next steps
  
  -Open "Git Bash" At the same project folder to use as a command line 
  
- <Key> git init 
+ [Key] git init 
 
  -it shows "(master)" in git bash command line
 
@@ -85,7 +90,7 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
  -meaning we have created "Git repository" on our "local" 
 
- <Key> git status
+ [Key] git status
 
  -show files status , if there's any "tracked file"
 
@@ -95,7 +100,7 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
  - But still haven't decided to "perminantly" committed to "Local repository" yet
 
- <key> git add file_name.file
+ [key] git add file_name.file
  
  -Adding the file we choose to staging area (the logal git repository we created)
 
@@ -105,25 +110,74 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
  -To store editing histories and versions (I still don't understand) 
 
- <key> git rm --cached file_name.file
+ [key] git rm --cached file_name.file
 
  -To remove the file we added from staging area
 
- <key> git add .
+ [key] git add .
 
  -To add all the file to "staging area"
 
- <key> git add *.file
+ [key] git add *.file
 
  -Ex. git add *.txt : means add all the .txt file to the staging area
 
 5.4 Local repository
 
- <key> git commit 
+ [key] git commit 
 
  -To "confirm" the files we "added" , the versions, **the perminantly editing history** from staging area to the local repository
 
- -
+ -You can check the position on branch (such as "master") and the committed files details/id in log later on (using [key] git log)
+
+ [key] git commit -m "message you want to write in the log"
+
+ -To commit with writing message in log
+
+ [key] git log
+
+ -To visit the history about what we've done on the local repo folder 
+
+ -such as add files which is permanantly here and showed up after you commit
+
+ -You can check the position on branch (such as "master") and the committed files details/id in log later on
+
+ [key] git status
+
+ -now, we have commit all the added files , let's check status anfd it say
+
+  "$ git status
+
+  On branch master
+
+  nothing to commit, working tree clean"
+
+5.4.1 Editing the files and changing/updating versions
+
+ -when Deverloper do the work with VScode on their own local PC , the status show "modified files"
+
+ -[meaning] modified file : You have edited the file but you haven't committed to your local repo yet
+
+ -You should [key] git status , and you will see that it show the modified file
+
+ -Then you [key] git add . , to staging area first.
+
+ -finally, you [key] git commit -m "version 2". Added to local repo completed with already updated version.
+
+ [observation] you can choose which files to add in staging area , but when you use [key] git commit , It add all files that already added into staging 
+ area to Local repo
+
+5.4.2 Creating file with another git account 
+
+ - Changing user name and email on git bash (my own second account)
+ 
+ - do the same step , and after committed let's [key] git log , you will see the second acc in local repo log history too
+
+ 
+
+ 
+
+
 
  
 
