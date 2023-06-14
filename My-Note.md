@@ -47,8 +47,12 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 -name : git config --global user.name "your_user_name"
 -email : git config --global user.email "your_user_email" 
 
-5.Git 
- 
+5.Git Workflow
+
+5.1 Create a Project folder and files (untracked by Git) : You can use Git Bash to create files
+
 
  
 ***
+
+
