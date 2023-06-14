@@ -3,11 +3,14 @@ Learning Tracking : Git and # parallel programming
 
 
 *Topics
+
 -Git/Virtual Environment
+
 -Github wiki
 
 
 *Achieved
+
 -Clone: Using "clone" from Github repo to our file folder (destination) and open in VScode
 
 -KEY ON VScode to download Clone : Ctrl+Shift+P , then patse the clone link
@@ -19,6 +22,14 @@ Learning Tracking : Git and # parallel programming
 -RUN "python python_file_name.py" and ENTER 
 
 -Use Git on my desktop and learning some significant keys
+
+-Use keys to create file from "Git Bash"
+
+-Using "git init" key to create "Local Git Repository" 
+
+-Using "git status" to check untracked/tracked files status
+
+
 
 
 And I'm moving this to Git Wiki and take some notes on
@@ -49,7 +60,80 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
 5.Git Workflow
 
-5.1 Create a Project folder and files (untracked by Git) : You can use Git Bash to create files 
+5.1 (Working Directory , untracked by Git) Create a Project folder and files : You can use Git Bash to create project files 
+
+(optional)(Working Directory , untracked by Git) Open the project folder on text editor , I use "VS code" as a text editor
+
+5.2 (Working Directory , tracked by Git) Git init : 
+
+ - Using Git to check or inspect the project files informations such as locations
+ - Continue to next steps
+ 
+ -Open "Git Bash" At the same project folder to use as a command line 
+ 
+ <Key> git init 
+
+ -it shows "(master)" in git bash command line
+
+ -it shows a folder name ".git" in our project folder 
+
+ -Before we use "git init" , still doesn't track any files
+
+ -After we use "git init" , "start" the fist step to track files 
+ 
+ -But git status still show as untracked files
+
+ -meaning we have created "Git repository" on our "local" 
+
+ <Key> git status
+
+ -show files status , if there's any "tracked file"
+
+5.3 staging area
+
+ - We just create and use the "staging" area to temporarily work like editing codes , editing versions 
+
+ - But still haven't decided to "perminantly" committed to "Local repository" yet
+
+ <key> git add file_name.file
+ 
+ -Adding the file we choose to staging area (the logal git repository we created)
+
+ -But still not perminantly 
+
+ -Status : tracked file
+
+ -To store editing histories and versions (I still don't understand) 
+
+ <key> git rm --cached file_name.file
+
+ -To remove the file we added from staging area
+
+ <key> git add .
+
+ -To add all the file to "staging area"
+
+ <key> git add *.file
+
+ -Ex. git add *.txt : means add all the .txt file to the staging area
+
+5.4 Local repository
+
+ <key> git commit 
+
+ -To "confirm" the files we "added" , the versions, **the perminantly editing history** from staging area to the local repository
+
+ -
+
+ 
+
+
+
+
+ 
+
+ 
+
 
 
  
