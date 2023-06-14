@@ -29,6 +29,8 @@ Learning Tracking : Git and # parallel programming
 
 -Using "git status" to check untracked/tracked files status
 
+-Do the workflow , create file , add file , commit file , check diff
+
 
 
 
@@ -199,6 +201,8 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
  -[meaning] modified file : You have edited the file but you haven't committed to your local repo yet
 
+ -[note] the orange "M" that show on VScode means "M=Modified file" , haven't added to staging area and committed to local repo yet
+
  -You should [key] git status , and you will see that it show the modified file
 
  -Then you [key] git add . , to staging area first.
@@ -222,6 +226,21 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
  
  - do the same step , and after committed let's [key] git log , you will see the second acc in local repo log history too
 
+
+5.4.3 Comparing Versions
+
+
+wiki_images/git diff.png
+
+
+
+ [key] git log --oneline : To get the usable committed id
+
+ [key] git diff <committed id 1><committed id 2> : To campare between two versions of the committed local repo file
+
+ -Color and -,+ : red and "-" is the former version VS green and "+" is the updated version
+
+ <img width="786" alt="git diff" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/5c7c734c-a0a4-4ca4-8251-0b075f7b5968">
  
 
  
