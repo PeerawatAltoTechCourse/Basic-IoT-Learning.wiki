@@ -295,6 +295,92 @@ wiki_images/git diff.png
 
 <img width="464" alt="git show HEAD" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/8135028d-1ab4-4384-ab83-73e328e46b15">
 
+ [key]  git reset --soft <commit-id> : Soft reset , moves from present commit version to the specified commit<follow the commit id> while preserving the changes made. This means the changes are "staged" and ready to be committed again.
+
+ [key] git reset --mixed <commit-id> : moves from present commit version to the specified commit<follow the commit id> but it resets the staging area to match the commit. Changes made in subsequent commits are "not staged", and you need to add and commit them again
+
+ [key] git reset --hard <commit-id> :  moves from present commit version to the specified commit<follow the commit id>  It resets both the staging area and the working directory to match the commit, effectively deleting any uncommitted changes.
+
+6. Git branching
+-master branch , pointed by HEAD pointer , is the main branch and created when using git init
+
+-feature branch , is separated from the master branch and used for developing a specific feature or implementing a particular functionality 
+
+-**when to want to switch or move the main work , you can "checkout" from master to feature branch
+
+-you can merge the master branch and feature branch
+
+6.1 To create a new branch /feature , switch branch , delete branch
+
+<img width="379" alt="create,switch,delete branch" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/6042dd3b-f2a9-44d9-ba6b-11b28c1f64b0">
+
+[key] git branch 
+
+-[note] the * called "star" is the HEAD pointer , showing that we working on this branch
+
+-check all branches we have in the project
+
+[key] git checkout -b <new_branch_name>
+
+-[note] the new branch name we can't use spacebar to name it
+
+-create a new branch and switch to work on the new branch at the same time
+
+[key] git checkout master : switch back to use the master/main branch
+
+[key] git checkout feature_name : switch back to use the feeature branch
+
+[key] git branch -d <branch_name> : delete branch
+
+6.2 merge branch: switch between master and feature branch to increase working effiency
+
+6.2.1 master branch
+
+<img width="224" alt="master" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/ae77e3a1-5294-40c7-b9d5-5e91322dc572">
+
+
+6.2.2 switch to the created new feature branch
+
+[key] git checkout <feature branch name that we named>
+
+<img width="606" alt="switch to feature and work" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/a34b6b25-f989-4935-b0f1-1f09b14a8c8b">
+
+[note] 
+
+-the feature branch is fresh , so the master text are not showed on the feature branch 
+
+-the feature branch's not showed anything yet 
+
+
+6.2.3 add info to the created new feature branch , add , commit 
+
+-It's appearently separated from the master branch info. So in this , case we are not confused while working.
+
+<img width="728" alt="switch to feature and work2" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/1f226007-2f4b-4d7a-9d9a-97a38b6fdb63">
+
+6.2.4 switch back to master , ready to merge with the feature branch 
+
+[key] git checkout master
+
+<img width="738" alt="switch to master" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/036dcee5-231f-4f05-b0b3-9960a2d73eae">
+
+6.2.5 merge
+
+[key] git merge <feature branch name>
+
+-Do a little adjustment if there's a conflict between both branches
+
+-You will get the merged file on master branch
+
+<img width="736" alt="merge" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/d68794ac-5948-437e-81e9-09015cca9476">
+
+
+
+
+
+
+
+
 
  
 
