@@ -43,7 +43,38 @@ Self Learning 1 : Beginner Git & Github Course  "https://youtu.be/X3bQzBhRMKQ"
 
 2.Then, I can update(sync) on the server using Pull/Merge/Push
 
-3.Git can track versions. If there's new members , they can back using or debugging any of old versions.
+3.Basics before Using Bash
+
+-Git can track versions. If there's new members , they can back using or debugging any of old versions.
+
+[key] nano 
+
+
+<img width="473" alt="nano file" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/bc0dae08-69c5-429e-8c31-9fc0387cb267">
+
+
+
+-used as a default command-line editor in some systems.
+
+-Nano is not directly related to Git. 
+
+-It is used for editing files, including Git configuration files or commit messages.
+
+
+
+[key] cat
+
+
+
+<img width="464" alt="cat file" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/56d5d1c8-4ba6-4f61-9a38-1b201f6e21ab">
+
+
+
+-A command in Unix-like systems that stands for "concatenate." 
+
+- It is used to display the contents of files on the command line. 
+
+-While you can use "cat" to view the contents of files tracked by Git, it is not a Git-specific command.
 
 4.Key for Git bash (Local)
 
@@ -241,7 +272,29 @@ wiki_images/git diff.png
  -Color and -,+ : red and "-" is the former version VS green and "+" is the updated version
 
  <img width="786" alt="git diff" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/5c7c734c-a0a4-4ca4-8251-0b075f7b5968">
+
+
+ [key] git log --staged : used to display the differences between the files in the staging area (also known as the index) and the last commit. 
+
  
+ <img width="402" alt="git diff --staged" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/8dae0e06-cbee-452a-bddb-21fa5924c123">
+
+
+
+
+ [key] git log --n number(1/2/3...) [key] git log --n 3:  Git will display the three most recent commits in the repository, starting from the latest commit and going back in history. The output will include information.
+
+
+ <img width="364" alt="git log -n" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/86b18948-a459-4bc3-b5ce-9870ab0d2329">
+
+ [key] git checkout file_name.file : to restore the file back , If you accidently delete all the file or edit something and you want the lastest version back
+
+ [key] git reset filename.file : If you want to get the file out of staging area (index)
+
+ [key] git show HEAD : show the lastest version with details , (HEAD->master) means that is the lastest version
+
+<img width="464" alt="git show HEAD" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/8135028d-1ab4-4384-ab83-73e328e46b15">
+
 
  
 
