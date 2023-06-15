@@ -374,6 +374,15 @@ wiki_images/git diff.png
 
 <img width="736" alt="merge" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/d68794ac-5948-437e-81e9-09015cca9476">
 
+7.Push 
+
+-update to code from dev's local repository to remote repository (on gitHub server)
+
+-team can visit the same code on the server
+
+
+
+
 
 
 
