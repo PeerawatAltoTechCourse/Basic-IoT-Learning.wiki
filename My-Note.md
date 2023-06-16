@@ -414,6 +414,16 @@ wiki_images/git diff.png
 
 8.Pull
 
+[key] git pull : If there's any changes on the remote such as the team fix something on remote and commit ,You can pull the code from the remote project repository to your local 
+
+[add "3.Solar cell" on remote/github and commit, there's no change on local/VS code ]
+
+<img width="960" alt="edit on remote " src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/fa38364c-17f4-40d9-b4ad-ddac46d044fd">
+
+[key, git pull , then on vscode we see the file automatically pop the sentence we've added and committed]
+
+<img width="795" alt="git pull" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/3c22cb97-da97-4251-ab65-92fc2a9b4563">
+
 
 
 
