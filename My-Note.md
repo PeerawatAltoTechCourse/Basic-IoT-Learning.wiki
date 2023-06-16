@@ -380,6 +380,39 @@ wiki_images/git diff.png
 
 -team can visit the same code on the server
 
+[key] git branch -M main : To rename "master" to "main"
+
+<img width="379" alt="rename" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/e95e2f41-efc6-4753-b060-21b38eb841c3">
+
+7.1 To Add original to remote repository
+
+-first , let's create new remote repository name "Test2"
+
+<img width="897" alt="test2" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/e1e235ea-c563-4a4e-aa30-4f32b3f24ba2">
+
+-(important) setting up the remote repositary
+
+<img width="472" alt="git remote add original" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/7690226f-f5a4-4a0e-b6c5-51094ce35b2c">
+
+<img width="466" alt="git push -u origin(remote repo name) main(local branch)" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/b47377ce-d300-44e8-986a-89de76225caa">
+
+[key] git remote -v : Verify the existing remote to see a list of the existing remotes. Make sure the "origin" remote is not already added. If it appears in the list, you can proceed with using the existing remote instead of adding it again.
+
+[key] git remote set-url origin <new URL> : Update the existing remote: If you want to update the URL or other details of the existing "origin" remote,  Replace <new URL> with the desired URL for the remote repository.
+
+[key] git remote rename origin <new name> : Rename or remove the existing remote: If you want to use the name "origin" for a different remote repository, you can either rename the existing remote . To rename the remote, replacing <new name> with the desired name. 
+
+[key] git remote add origin <URL> :  If you want to remove the existing remote, you can use the command git remote remove origin. 
+
+-Here's the result , we have our project file that I work on my local and upload to remote repositary so the team can work with this file
+
+<img width="678" alt="test2 2" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/341af1ab-b631-4ca8-a2e6-9e3322c7b415">
+
+- We can check the commit history too
+
+<img width="470" alt="check commit" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/a278d26c-5e8a-41eb-a5df-7f18a5253cc5">
+
+8.Pull
 
 
 
