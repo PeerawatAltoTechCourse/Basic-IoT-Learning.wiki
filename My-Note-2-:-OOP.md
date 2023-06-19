@@ -1,4 +1,5 @@
-Basic Components of OOP
+**Basic Components of OOP**
+
 
 1.Class & Object
 
@@ -12,12 +13,16 @@ Basic Components of OOP
 
 - OOP is made for Human's undertsanding
 
-- object has 1.Attribute (data member) and 2.behavior (method)
+- object has 1.Attribute/data member and 2.behavior/method
 
-- [ex] class : animal --> object : elephant -->
+- [ex] class : animal --> object : elephant --> 1.Atribute = name , weight , color , ... and 2.behavior = run , eat , sleep ... 
 
 2.Encapsulation
 
 3.Inheritance
 
 4.Polymorphism
+
+**Salary man Project**
+
+
