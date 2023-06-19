@@ -25,4 +25,55 @@
 
 **Salary man Project**
 
+https://github.com/PeerawatAltoTechCourse/SalarymanProject
+
+1.Create a class with a function and an object under authority of the class 
+
+<img width="685" alt="call a object to do a function of class " src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/cabb28e2-9688-4d36-9fe5-d9a9664c1c37">
+
+"self" means we working with objects , see "attribute" to have self.name means we construct to do(action) something with object
+
+we define "method" as function(def) in "class"
+
+at 3rd line , we create "class" 
+
+at 4th line , we see "a function" of "class" syntax 
+
+at 5th line , I call its an action of the function
+
+at 9th line , define an "object" named emp1 under authority of "class" named Employe
+
+at 10th line ,use call 
+
+2.Add attributes in the function/method "detail"
+
+<img width="693" alt="attribute" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/f21656c7-a436-4520-bcc6-6f55c9cc5ca6">
+
+
+- both 5th and 6th lines are [syntax] "attributes" I add in the function/method/behavior detail
+
+- both 7th and 6th lines are [syntax] how to print string with an attribute
+
+
+2.1 Parameters of function , defining attribute as the parameters and objects working with the parameter
+
+<img width="456" alt="attribute2" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/b98e6caa-515e-431a-b005-5f6378488b8e">
+
+- [syntax] def detail(self,name,salary) , we add parameters to () of the function
+
+- the name and salary means you need to put them on to have successful using the function
+
+- 5th,6th lines means attribute is a parameter we define in finction() 
+
+- the attribute parameters name must be the same as parameter we put in the funtion() 
+
+- and already define in the function() that authorized  the attributes 
+
+- 12th-15th we put parameter info into the object that working by the function
+
+- Now we can have employee info more than one 
+
+
+
+
 
