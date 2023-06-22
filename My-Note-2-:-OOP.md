@@ -131,5 +131,23 @@ at 10th line ,use call
 
 5.1 Access Modifier 
 
+<img width="367" alt="AccModi" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/18a7c627-e82e-402e-83d8-d12c17a1085e">
+
+- Access modification is one topic of encapsulation (only concepts for human)
+
+- Access modification has 3 levels , 1.public 2.protected 3.private
+
+- 1.public : anyone can use the attribute and method to edit codes and do anything
+
+- so must check what methods or attributes are public 
+
+- If you want to encapsulate infomations , let's use "protected"
+
+- 2.protected , add "_" to attributes and medthods  
+
+- 3.private is the most stric way to encapsulate , can't never edit or change , add "__" to attributes and medthods
+
+
+
 
 
