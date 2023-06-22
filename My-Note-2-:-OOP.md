@@ -94,7 +94,42 @@ at 10th line ,use call
 
 - See the function of constructor (3rd,4th) work on both created object (15th,17th)
 
+3.1 Attribute on constructor
 
+<img width="663" alt="constructor3" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/95aee1bd-5b1b-40ae-b405-645ff67f03c8">
+
+- you can change attributes by going direct to that object follow with the qttribute you want to change
+
+4. More Tools on Function
+
+4.1 isinstance tool
+
+<img width="526" alt="isinstance" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/cab07c9b-0b13-4ea3-a4bb-6eddb8695905">
+
+- Using isinstance(obj,class)
+ 
+- you can check if the object is a subset of the class 
+
+4.2 dir tool
+
+
+<img width="720" alt="dir" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/32b5f5c2-ec3c-448a-93d9-7c0b8631a91f">
+
+
+- you can list attribute and method from the object 
+
+- show what are the attributes and the methods to use for working 
+
+4.3 class tool
+
+
+<img width="419" alt="class" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/0665f8c4-88ed-4572-8d1b-86915cf5bcd1">
+
+- check the class of the object 
+
+5.encapsulation
+
+5.1 Access Modifier 
 
 
 
