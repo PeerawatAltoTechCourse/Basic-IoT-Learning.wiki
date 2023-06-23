@@ -157,6 +157,67 @@ at 10th line ,use call
 
 - So you can write the class and get to the variable like line 22nd
 
+6.Inheritance
+
+<img width="452" alt="Inheritance" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/32e69dfb-2c69-47be-9d1d-22809a01ec86">
+
+<img width="318" alt="Inheritance2" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/ebeb25d7-ac75-43f9-ab7c-5d5e4338be6c">
+
+- Inheritance establishes an relationship between classes, where a subclass or child class inherits characteristics from its superclass or parent class. The subclass inherits all the non-private members (attributes and methods) of its superclass
+
+- the left pic shows that the child class need the parameters because its a required parameter in a function of the parent class
+
+-the right pic shows the syntax and the completed child class works
+
+-after you created an object from child class , you can use attributes from parent class.
+
+7.super
+
+--what is super
+
+- Accessing the superclass's methods: By using super(), you can call methods defined in the superclass, even if they have been overridden in the subclass. This allows you to **extend the functionality of the superclass while retaining its original behavior.**
+
+-Initializing the superclass: When creating an instance of a subclass, you often want to initialize the attributes defined in both the subclass and the superclass. super() allows you to **invoke the superclass's __init__() method ** to ensure that its initialization code is executed along with the subclass's initialization code
+
+-- Why do we have to use "super"?
+
+<img width="412" alt="why we use super" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/f934692a-9121-49f5-866b-b99ac931c9e0">
+
+- Ans. We don't want employee to submit the known department. Only want the name and salary
+
+<img width="722" alt="super" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/be72f3b1-7620-4323-a7d0-b2586c5b56d0">
+
+
+-In this example, the Employee class has an __init__() method and a show() method. The Accounting , Lawer , Programming class inherit from Employee and overrides the show() method. Ex. Inside the Accounting class's __init__() method, super().__init__(name,salary) is used to invoke the __init__() method of the superclass, to ensure that the name and salary attributes are initialized properly.
+
+- We sent the dapartment name through super method to the parent class / Employee class 
+
+- So you can use the __init__ method of the parent class to work with show() method
+
+-Line 19th , 25th ,30th to Line 5th
+
+8.Polymorphism
+
+- It enables the use of a single interface or method to represent multiple related objects
+
+- Providing flexibility and extensibility in code design
+
+8.1 Method Overloading: Method overloading refers to defining multiple methods in a class with the same name but different parameter lists.(python not support)
+
+<img width="805" alt="polyOverload" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/7088a6b1-9bb4-4654-a5c0-4c854d85b72f">
+
+- overloading parameters in the function of different child function with the same parent class
+
+- Each child class object , add more of its special/functional parameters , [Line 18 28 40]
+
+- Add attribute which using that added parameters in the init function , [Line 20 30 31 42]
+
+- Define show function/method which print about added ones [Line 21 32 43]
+
+- And if you want to show everything , don't forget to "super" the show function from parent class [Line 22 33 44]
+
+8.2 Method Overriding: Method overriding occurs when a child class defines a method with the same name as a method in its parent class
+
 
 
 
