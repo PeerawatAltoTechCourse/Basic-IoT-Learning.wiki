@@ -147,6 +147,16 @@ at 10th line ,use call
 
 - 3.private is the most stric way to encapsulate , can't never edit or change , add "__" to attributes and medthods
 
+5.2 class variable
+
+<img width="404" alt="class var" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/9c69155f-3ac3-42ac-ab21-ce382edb01e1">
+
+- Instance varible is a variable used when there's a object created
+
+- Class variable , there's no need to create an object to use the method (3rd & 4th line) 
+
+- So you can write the class and get to the variable like line 22nd
+
 
 
 
