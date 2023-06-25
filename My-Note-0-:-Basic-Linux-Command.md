@@ -8,7 +8,9 @@
 
 - But we can do the things like File Explorer do , by command set called "command line interface"
 
-Let's start **Linux Command**
+
+
+**Command Line**
 
 1.cd
 
@@ -122,6 +124,10 @@ Let's start **Linux Command**
 8.Help
 
 <img width="399" alt="help" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/d268ac72-ba18-42ee-86cb-c1d9a9e82bf8">
+
+**Bash shell**
+
+
 
 
 
