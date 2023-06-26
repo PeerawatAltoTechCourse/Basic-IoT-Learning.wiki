@@ -125,7 +125,59 @@
 
 <img width="399" alt="help" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/d268ac72-ba18-42ee-86cb-c1d9a9e82bf8">
 
-**Bash shell**
+**Git Bash shell**
+
+-_ls list_
+
+ls -l = show permission details
+
+ls -a = also show the hidden files
+
+ls -A = . and .. are not showed
+
+ls -l dotenv/*.txt = show txt files
+
+ls -lX = sort the files by type of file
+
+ls -d */ = show only folder 
+
+ls *.txt && *.json = show both file type
+
+
+-_cat = concatenat = การเชื่อม_
+
+cat <file> = show contexts in file.
+
+cat -n <file> = show contexts in file with number of rows.
+
+cat file1 file2 > file3 = merge file1 file2 to file3
+
+cat file1 >> file2 = to get file1 connect with file2
+
+-_make directory/folder_
+
+mkdir <folder name> = make a folder in the present directory
+
+mkdir desktop/<folder name> = make a folder in another path
+
+-_copy_
+
+cp file1 file2 = create file2 while copy file1
+
+-_move_ 
+
+mv folderpath1/file1 folderpath2 = move file1 from folderpath1 to folderpath2
+
+mv *.flietype folderpath = move all filetype to a folder
+
+-_find_ 
+
+find . -name "a*" = find the file on current directory that start with letter a
+
+
+
+
+
 
 
 
