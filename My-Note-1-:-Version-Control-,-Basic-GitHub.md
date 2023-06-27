@@ -402,7 +402,7 @@ wiki_images/git diff.png
 
 [key] git remote rename origin <new name> : Rename or remove the existing remote: If you want to use the name "origin" for a different remote repository, you can either rename the existing remote . To rename the remote, replacing <new name> with the desired name. 
 
-[key] git remote add origin <URL> :  If you want to remove the existing remote, you can use the command git remote remove origin. 
+[key] git remote add origin <URL> : used in Git to associate a remote repository with your local Git repository. The "origin" in the command is typically the conventional name given to the main remote repository, although you can choose a different name if desired.
 
 -Here's the result , we have our project file that I work on my local and upload to remote repositary so the team can work with this file
 
