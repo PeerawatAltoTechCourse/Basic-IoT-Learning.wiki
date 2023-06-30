@@ -424,6 +424,27 @@ wiki_images/git diff.png
 
 <img width="795" alt="git pull" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/3c22cb97-da97-4251-ab65-92fc2a9b4563">
 
+9.Fetch
+
+**[in case you forgot to Pull] Updates were rejected because the remote contains work that you don't have locally**
+
+<img width="441" alt="error_not_local" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/5bd29921-cba4-4757-a3c9-1d3a502c8852">
+
+
+[key] _git fetch origin main_
+
+
+<img width="352" alt="fetch" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/090b504a-4d3e-4683-bbdc-0b61648b04a4">
+
+
+1.Git connects to the remote repository named origin.
+
+2.It retrieves information about the latest commits and changes made to the main branch in the remote repository.
+
+3.Git fetches the new commits and updates from the main branch and stores them locally in your repository.
+
+4.It updates the remote-tracking branch origin/main to reflect the latest state of the main branch in the remote repository
+
 
 
 
