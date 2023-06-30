@@ -412,21 +412,10 @@ wiki_images/git diff.png
 
 <img width="470" alt="check commit" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/a278d26c-5e8a-41eb-a5df-7f18a5253cc5">
 
-8.Pull
 
-[key] git pull : If there's any changes on the remote such as the team fix something on remote and commit ,You can pull the code from the remote project repository to your local 
+8.Fetch
 
-[add "3.Solar cell" on remote/github and commit, there's no change on local/VS code ]
-
-<img width="960" alt="edit on remote " src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/fa38364c-17f4-40d9-b4ad-ddac46d044fd">
-
-[key, git pull , then on vscode we see the file automatically pop the sentence we've added and committed]
-
-<img width="795" alt="git pull" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/3c22cb97-da97-4251-ab65-92fc2a9b4563">
-
-9.Fetch
-
-**[in case you forgot to Pull] Updates were rejected because the remote contains work that you don't have locally**
+**Updates were rejected because the remote contains work that you don't have locally**
 
 <img width="441" alt="error_not_local" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/5bd29921-cba4-4757-a3c9-1d3a502c8852">
 
@@ -437,13 +426,25 @@ wiki_images/git diff.png
 <img width="352" alt="fetch" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/090b504a-4d3e-4683-bbdc-0b61648b04a4">
 
 
-1.Git connects to the remote repository named origin.
+- 1.Git connects to the remote repository named origin.
 
-2.It retrieves information about the latest commits and changes made to the main branch in the remote repository.
+- 2.It retrieves information about the latest commits and changes made to the main branch in the remote repository.
 
-3.Git fetches the new commits and updates from the main branch and stores them locally in your repository.
+- 3.Git fetches the new commits and updates from the main branch and stores them locally in your repository.
 
-4.It updates the remote-tracking branch origin/main to reflect the latest state of the main branch in the remote repository
+- 4.It updates the remote-tracking branch origin/main to reflect the latest state of the main branch in the remote repository
+
+9.Pull
+
+[key] git pull : If there's any changes on the remote such as the team fix something on remote and commit ,You can pull the code from the remote project repository to your local 
+
+[add "3.Solar cell" on remote/github and commit, there's no change on local/VS code ]
+
+<img width="960" alt="edit on remote " src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/fa38364c-17f4-40d9-b4ad-ddac46d044fd">
+
+[key, git pull , then on vscode we see the file automatically pop the sentence we've added and committed]
+
+<img width="795" alt="git pull" src="https://github.com/PeerawatAltoTechCourse/Test/assets/132571902/3c22cb97-da97-4251-ab65-92fc2a9b4563">
 
 
 
